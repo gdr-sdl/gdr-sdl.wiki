@@ -1,6 +1,4 @@
-Welcome to the sae-gdr-gpl wiki!
 
-# Documentation Technique -  GDR-GPL
 
 ### Equipe : 
 - Mete Yalcin
