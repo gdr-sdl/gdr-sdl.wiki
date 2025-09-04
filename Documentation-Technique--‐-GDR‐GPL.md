@@ -5,12 +5,13 @@
 ## I. Introduction
 Ce document technique a été produit dans le cadre du projet de refonte du site du Groupe de Recherche (GDR) du CNRS, d’un point de vue technique mais aussi organisationnel.
 
+1.1 Contexte du projet 
+Le site existant, construit sur la plateforme WordPress, présente plusieurs inconvénients: il est considéré comme peu pratique, peu convivial et complexe à maintenir. Par ailleurs, son fonctionnement ne favorise pas son utilisation par les membres de la communauté. 
+
 ## II. Présentation du projet
 
 ## II. Description du projet
 
-
-#### 2.1 Objectifs du projet
 #### Equipe : 
 - Mete Yalcin : **Développeur**
 - Adrien Faure : **Scrum Master et Développeur**
@@ -19,6 +20,7 @@ Ce document technique a été produit dans le cadre du projet de refonte du site
 - Matthias Lionardo : **Product Owner et Développeur**
 - Matthias Papa-Patsoumoudou : **Développeur**
  
+#### 2.1 Objectifs du projet
 
 ## III. Architecture
 
