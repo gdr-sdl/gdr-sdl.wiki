@@ -1,4 +1,4 @@
-#### 1.1 Equipe : 
+#### Equipe : 
 - Mete Yalcin : **Développeur**
 - Adrien Faure : **Scrum Master et Développeur**
 - Naila Bon : **Développeuse**
