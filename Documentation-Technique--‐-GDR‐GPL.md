@@ -8,7 +8,17 @@ Ce document technique a été produit dans le cadre du projet de refonte du site
 ### 1.1 Contexte du projet 
 Le site existant, construit sur la plateforme WordPress, présente plusieurs inconvénients: il est considéré comme peu pratique, peu convivial et complexe à maintenir. Par ailleurs, son fonctionnement ne favorise pas son utilisation par les membres de la communauté de recherche. 
 
+Il a donc été décidé de procéder à une refonte complète du site en s’appuyant sur Hugo mais aussi GitHub pour les vérifications et assurer la fiabilité et la qualité des contenus. 
+
+Ce choix permet :
+
+- d’automatiser la génération et la mise à jour des pages web,
+- d’améliorer la fiabilité et la rapidité du site
+
 ## II. Présentation du projet
+Le but du projet est de créer un site moderne et collaboratif pour le GDR. Les informations (participants, laboratoires, nouvelles, publications) seront structurées en fichiers Markdown, facilitant à Hugo la création automatique des pages HTML.
+
+L'emploi de GitHub Actions garantira un déploiement automatisé, tout en incluant des contrôles (orthographe, validation des données) . Également le site respectera la charte graphique existante et toutes les contraintes imposées .
 
 ## II. Description du projet
 
