@@ -10,12 +10,12 @@
 ## II. Description du projet
 
 #### 1.1 Equipe : 
-- Mete Yalcin
-- Adrien Faure
-- Naila Bon
-- Ethan Besse
-- Matthias Lionardo
-- Matthias Papa-Patsoumoudou
+- Mete Yalcin : **Développeur**
+- Adrien Faure : **Scrum Master et Développeur**
+- Naila Bon : **Développeuse**
+- Ethan Besse : **Développeur**
+- Matthias Lionardo : **Product Owner et Développeur**
+- Matthias Papa-Patsoumoudou : **Développeur**
 
 #### 1.3 Objectifs du projet
 
