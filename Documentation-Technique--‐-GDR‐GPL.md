@@ -16,6 +16,19 @@
 
 ## II. Présentation du projet
 
+## II. Description du projet
+
+#### 1.1 Equipe : 
+- Mete Yalcin
+- Adrien Faure
+- Naila Bon
+- Ethan Besse
+- Matthias Lionardo
+- Matthias Papa-Patsoumoudou
+
+#### 1.3 Objectifs du projet
+
+ 
 
 ## III. Architecture
 
