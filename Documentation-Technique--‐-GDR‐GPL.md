@@ -21,6 +21,48 @@ Le site existant, construit sur la plateforme WordPress, présente plusieurs inc
 - Matthias Papa-Patsoumoudou : **Développeur**
  
 #### 2.1 Objectifs du projet
+**Problématique :** Garantir la simplicité et la fiabilité du site du GDR-GPL du CNRS pour publier des articles via GitHub. Faire un rendu statique rapide et simple. Mettre en place un site responsive en gardant la même charte graphique, sans base de données ni backend.
+
+**Objectif :** Refondre le site avec un générateur statique en utilisant le framework Hugo, généré par GitHub Actions et les pull requests, avec un déploiement automatique via GitHub actions.
+
+**Validation technique :**
+
+* Valider la navigation et l’affichage sur desktop et mobile sur les navigateurs populaires comme Chrome, Firefox etc.
+* Faire le setup de GitHub Actions pour le build et le déploiement.
+* Mettre en place des vérifications automatiques via une ia à la fois pour l'orthographe, les liens, le contenu des fichiers Markdown.
+* Faire une revue humaine des PR avant chaque publication.
+
+**Expérience utilisateur :**
+
+* Faire une interface claire et sobre comme c'est déjà le cas dans la version existante.
+* Mettre en place une recherche et une catégorisation par groupe quand c’est utile.
+* Faire une navigation fluide et comfortable pour les rendus.
+
+**Affichage et contenu :**
+
+* Assurer un chargement et un rendu rapide.
+* Documenter les contraintes des fichiers Markdown (4 lignes minimum, images obligatoires etc.).
+
+**Fonctionnalités clés :**
+
+* Après chaque validation de PR, faire la génération des pages HTML.
+* Pages générées par fichiers Markdown.
+* Prévisualisation pour chaque Pull Requenst.
+* Couplage avec myGDR.
+
+**Robustesse et sécurité :**
+
+* Hébergement statique pour limiter les possibilités attaque.
+* Commits dans le repo permettant une versionnage de chaque action.
+
+**Alignement avec les objectifs de l’entreprise :**
+
+* Représenter l’identité du GDR GPL.
+* Simplifier la contribution via GitHub le format MarkDown.
+* Reprendre le contenu du site actuel.
+* Avoir documentation claire
+* Préparer un couplage futur avec le site officiel myGDR.
+
 
 ## III. Architecture
 
