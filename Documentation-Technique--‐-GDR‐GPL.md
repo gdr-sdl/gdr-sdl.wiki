@@ -18,7 +18,9 @@ Ce choix permet :
 ## II. Présentation du projet
 Le but du projet est de créer un site moderne et collaboratif pour le GDR. Les informations (participants, laboratoires, nouvelles, publications) seront structurées en fichiers Markdown, facilitant à Hugo la création automatique des pages HTML.
 
-L'emploi de GitHub Actions garantira un déploiement automatisé, tout en incluant des contrôles (orthographe, validation des données) . Également le site respectera la charte graphique existante et toutes les contraintes imposées .
+L'emploi de GitHub Actions garantira un déploiement automatisé, tout en incluant des contrôles (orthographe, validation des données) . 
+
+Également le site respectera la charte graphique existante et toutes les contraintes imposées .
 
 ## II. Description du projet
 
