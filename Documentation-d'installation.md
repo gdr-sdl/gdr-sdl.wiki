@@ -3,5 +3,5 @@
 Pour mettre a jour le theme il faut executer cette commande
 
 `
-git subtree pull --prefix=themes/mon-site https://github.com/gdr-gpl/theme main --squash
+git submodule update --init --recursive
 `
