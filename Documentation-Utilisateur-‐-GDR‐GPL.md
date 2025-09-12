@@ -21,7 +21,7 @@ Pour le mettre à jour, plusieurs commandes sont possibles selon le besoin.
 
 ### 1. Initialiser et mettre à jour vers la dernière version distante
 ```
-git submodule update --init --recursive -remote
+git submodule update --init --recursive --remote
 ```
 - `--init` initialise le sous-module s’il n’est pas encore présent.
 
