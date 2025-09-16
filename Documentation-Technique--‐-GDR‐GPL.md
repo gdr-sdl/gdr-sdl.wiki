@@ -81,4 +81,14 @@ L'emploi de GitHub Actions garantira un déploiement automatisé, tout en inclua
 
 ## IV. Présentation diagrammes
 
+![Diagramme des cas d'utilisation du site](https://github.com/user-attachments/assets/7463ed71-2236-4462-b319-7ae7538732fb "Diagramme des cas d'utilisation du site")
 
+*Figure 1 : Diagramme des cas d'utilisation du site*
+
+Dans ce diagramme des cas d’utilisation du site GDR SDL, on peut voir :
+
+* Le Visiteur et l’Administrateur peuvent consulter les actualités.
+
+* Le Chercheur propose des actualités via pull request sur GitHub.
+
+* L’Administrateur valide ou refuse ces propositions, ce qui inclut leur publication.
