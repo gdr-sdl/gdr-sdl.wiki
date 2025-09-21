@@ -1,16 +1,19 @@
-## Ajout d’un article de blog
+## Création d’un contenu avec Hugo
 
-Pour créer un nouvel article avec Hugo, utilisez la commande suivante :
+- Il faut créer un fichier **.md** directement dans un dossier.  
+- Chaque fichier commence par un bloc **Front Matter** en YAML.  
+- Le champ `type` peut être :  
+  - `news` → affiché dans les actualités  
+  - `page` → affiché comme page classique  
+- `date` est obligatoire pour l’archivage et l’affichage.  
+- `archives: ["AAAA-MM"]` permet d’ajouter l’article dans le menu des archives.  
+- Pour ajouter une page dans un menu, utiliser le champ `menu`. Exemple :  
+  ```yaml
+  menu:
+    hero:
+      weight: 0
+      name: "Nom de la page"
 
-`
-hugo new categorie/new_article.md
-`
-
-Exemple : 
-
-`
-hugo new post/new_post.md
-`
 
 ## Mise à jour du thème 
 
