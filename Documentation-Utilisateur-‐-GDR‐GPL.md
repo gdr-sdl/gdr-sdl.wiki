@@ -2,7 +2,7 @@
 <img width="150" height="100" alt="download" src="https://github.com/user-attachments/assets/b4e8b130-7950-4e92-a7f6-e2af62d7111f" />
 
 
-# Documentation Utilisateur et Contributeur - Site GDR SDL
+# Documentation Utilisateur - Site GDR SDL
 
 **Version** : 2.0.0
 **Date** : Octobre 2025  
