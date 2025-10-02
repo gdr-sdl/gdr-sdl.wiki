@@ -145,7 +145,7 @@ Utilise **re.findall()** pour détecter ou pour extraire des sous-chaînes corre
 
 ### CheckEmptyFiles.py
 - Parcourt tous les **.md** via **os.walk()**.
-- Si taille = 0 ou uniquement YAML vide → erreur.
+- Si taille = 0  → erreur.
 
 ### CheckDates.py
 - Conversion en objet datetime pour valider.
@@ -165,5 +165,8 @@ Utilise **re.findall()** pour détecter ou pour extraire des sous-chaînes corre
 
 ## VI. Eléments de codes significatifs
 
+### CheckEmptyFiles.py
+<img width="600" height="800" alt="download" src="https://github.com/gdr-sdl/gdr-sdl/blob/dev/static/assets/png/EmptyFile.png" />
 
-<img width="700" height="500" alt="download" src="https://github.com/gdr-sdl/gdr-sdl/blob/dev/static/assets/png/EmptyFile.png" />
+Ce script Python vérifie si des fichiers ajoutés ou modifiés dans une pull request sont vides. Il utilise **git diff** pour récupérer la liste des fichiers concernés, puis contrôle leur taille.
+S'il en trouve de vides, il les affiche et retourne une erreur.
