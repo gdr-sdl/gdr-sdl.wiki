@@ -133,3 +133,10 @@ Dans ce diagramme des cas d’utilisation du site GDR SDL, on peut voir :
 * Le Chercheur propose des actualités via pull request sur GitHub.
 
 * L’Administrateur valide ou refuse ces propositions, ce qui inclut leur publication.
+
+
+
+## V. Détails techniques
+
+### CheckLinks.py
+
