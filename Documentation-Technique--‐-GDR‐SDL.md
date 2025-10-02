@@ -1,4 +1,5 @@
 
+
 ![download](https://github.com/user-attachments/assets/a263bb9a-03eb-49e4-b9bb-741d25ae0709)
 <img width="150" height="100" alt="download" src="https://github.com/user-attachments/assets/b4e8b130-7950-4e92-a7f6-e2af62d7111f" />
 
@@ -77,6 +78,46 @@ L'emploi de GitHub Actions garantira un déploiement automatisé, tout en inclua
 
 
 ## III. Architecture
+
+
+### scripts
+- Dossier contenant les scripts de configuration.
+
+### .github/
+- Dossier dédié à la configuration GitHub, avec notamment les workflows utilisés pour l'intégration continue (CI/CD). 
+
+### archetypes
+- Dossier contenant des archétypes utilisés pour la création de contenu du site.
+
+### ci/
+- Dossier utilisé pour gérer les processus d'intégration continue, avec des scripts et configurations nécessaires pour l'automatisation des tests et des déploiements.
+
+### content/
+- Dossier principal contenant le contenu du site ou du projet. Il inclut des sous-dossiers pour organiser le contenu par catégorie(comme des actions, des écoles,  des groupes, etc.).
+
+### Conversion des données
+- Dossier dédié à la gestion des conversions de données, avec des sous-dossiers pour le contenu, les groupes, et les ressources statiques liées à ces conversions.
+
+### data
+- Dossier pour stocker des données, qui sont ensuite utilisées dans le projet.
+
+### Documents/
+- Dossier pour stocker des documents importants, comme les réunions et autres informations administratives ou organisationnelles.
+
+### layouts/
+- Dossier contenant les modèles de mise en page du site, avec des fichiers pour les "shortcodes" ou autres éléments réutilisables dans les pages.
+
+### public/
+- Dossier contenant tous les fichiers statiques destinés à être publiés sur le site.
+
+### static/
+- Dossier pour les fichiers statiques tels que les images, les documents et autres ressources.
+
+### themes/
+- Dossier contenant les thèmes du projet.
+
+
+
 
 
 ## IV. Présentation diagrammes
