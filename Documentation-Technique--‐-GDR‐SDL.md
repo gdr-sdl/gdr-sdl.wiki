@@ -136,7 +136,30 @@ Dans ce diagramme des cas d’utilisation du site GDR SDL, on peut voir :
 
 
 
-## V. Détails techniques
+## V. Détails techniques des scripts
 
 ### CheckLinks.py
+Utilise **re.findall()** pour détecter ou pour extraire des sous-chaînes correspondantes à partir de texte .
+- Retourne la liste des URLs pour vérification.
+
+
+### CheckEmptyFiles.py
+- Parcourt tous les **.md** via **os.walk()**.
+- Si taille = 0 ou uniquement YAML vide → erreur.
+
+### CheckDates.py
+- Conversion en objet datetime pour valider.
+- Vérifie si date_obj > datetime.now() → erreur.
+
+### CheckImages.py
+- Utilise os.path.getsize() pour mesurer les fichiers.
+
+### GenerateDocumentation.py
+- Parcourt /scripts, /archetypes, /content.
+- Génère un fichier de documentation .md listant toutes les fonctionnalités.
+
+### main.py
+- Gère l’ordonnancement des tests.
+- Agrège les erreurs.
+- Fournit un code retour unique (sys.exit(1) ou sys.exit(0)).
 
