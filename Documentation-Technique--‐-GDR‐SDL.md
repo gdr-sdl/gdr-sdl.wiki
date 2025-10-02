@@ -165,3 +165,5 @@ Utilise **re.findall()** pour détecter ou pour extraire des sous-chaînes corre
 
 ## VI. Eléments de codes significatifs
 
+
+<img width="700" height="500" alt="download" src="https://github.com/gdr-sdl/gdr-sdl/blob/dev/static/assets/png/EmptyFiles.png" />
