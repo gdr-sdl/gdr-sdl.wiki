@@ -178,4 +178,26 @@ S'il en trouve de vides, il les affiche et retourne une erreur.
 Cette fonction main() exécute une suite de tests définis (ex. : vérification des liens, détection de fichiers vides). Chaque test retourne un indicateur d’erreur, permettant d’afficher un résumé clair et précis des tests réussis/échoués. Le script renvoie un code de sortie non nul en cas d’échec, facilitant son intégration dans la CI.
 
 
+### baseOf.html
+<img width="600" height="600" alt="download" src="https://github.com/gdr-sdl/gdr-sdl/blob/dev/static/assets/png/baseOf.png" />
+
+Ce fichier définit la structure HTML principale du site Hugo. Il assemble dynamiquement les différentes parties de la page à l’aide des partials Hugo (head, header, hero, archive, etc.).
+
+### CheckLinks.py
+<img width="600" height="600" alt="download" src="https://github.com/gdr-sdl/gdr-sdl/blob/dev/static/assets/png/GetLink.png" />
+
+La fonction GetLinks() analyse un fichier Markdown et extrait tous les liens présents, qu’ils soient en syntaxe Markdown , en balise HTML (<a href<.....>). Elle retourne une liste de tuples (url, texte_affichage).
+
+### search.js
+<img width="600" height="800" alt="download" src="https://github.com/gdr-sdl/gdr-sdl/blob/dev/static/assets/png/search.png" />
+
+Ce script JS utilise la bibliothèque [Fuse.js](https://fusejs.io/) pour effectuer une recherche plein texte sur le site en analysant un fichier `index.json` généré au build. Il permet :
+- D’indexer les titres, descriptions et contenus des pages.
+- De surligner les résultats.
+- D'afficher dynamiquement les résultats dans la page.
+- De conserver la recherche dans l’URL via `?query=...`.
+
+Le fichier `index.json` est nécessaire et doit être généré à partir du contenu du site
+
+
 
