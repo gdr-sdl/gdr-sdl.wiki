@@ -163,3 +163,5 @@ Utilise **re.findall()** pour détecter ou pour extraire des sous-chaînes corre
 - Agrège les erreurs.
 - Fournit un code retour unique (sys.exit(1) ou sys.exit(0)).
 
+## VI. Eléments de codes significatifs
+
