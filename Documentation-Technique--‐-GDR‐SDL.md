@@ -86,7 +86,7 @@ L'emploi de GitHub Actions garantira un déploiement automatisé, tout en inclua
 ### .github/
 - Dossier dédié à la configuration GitHub, avec notamment les workflows utilisés pour l'intégration continue (CI/CD). 
 
-### archetypes
+### archetypes/
 - Dossier contenant des archétypes utilisés pour la création de contenu du site.
 
 ### ci/
@@ -95,7 +95,7 @@ L'emploi de GitHub Actions garantira un déploiement automatisé, tout en inclua
 ### content/
 - Dossier principal contenant le contenu du site ou du projet. Il inclut des sous-dossiers pour organiser le contenu par catégorie(comme des actions, des écoles,  des groupes, etc.).
 
-### Conversion des données
+### Conversion des données/
 - Dossier dédié à la gestion des conversions de données, avec des sous-dossiers pour le contenu, les groupes, et les ressources statiques liées à ces conversions.
 
 ### data
@@ -170,3 +170,12 @@ Utilise **re.findall()** pour détecter ou pour extraire des sous-chaînes corre
 
 Ce script Python vérifie si des fichiers ajoutés ou modifiés dans une pull request sont vides. Il utilise **git diff** pour récupérer la liste des fichiers concernés, puis contrôle leur taille.
 S'il en trouve de vides, il les affiche et retourne une erreur.
+
+
+### main.py
+<img width="500" height="500" alt="download" src="https://github.com/gdr-sdl/gdr-sdl/blob/dev/static/assets/png/main.png" />
+
+Cette fonction main() exécute une suite de tests définis (ex. : vérification des liens, détection de fichiers vides). Chaque test retourne un indicateur d’erreur, permettant d’afficher un résumé clair et précis des tests réussis/échoués. Le script renvoie un code de sortie non nul en cas d’échec, facilitant son intégration dans la CI.
+
+
+
