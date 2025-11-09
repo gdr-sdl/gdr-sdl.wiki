@@ -89,14 +89,67 @@ Dans le contexte de la génération statique du site avec Hugo, les tests que no
   - Le build se termine sans erreur.
   - Les fichiers sont générés dans `public/`.
 
-#### 2. Vérification des liens internes
+#### 2. Vérification via des scripts ci/scripts
 
-- **Objectif** : Vérifier que tous les liens internes pointent vers des pages existantes.
-- **Étapes** :
-  1. Parcourir les pages et cliquer sur les liens internes.
-  2. Utiliser le script `CheckLinks.py` si disponible.
-- **Critères d’acceptation** :
-  - Aucun lien mort (404).
+- CheckLinks.py
+  - **Objectif** : Vérifier que les liens internes pointent vers des pages existantes.
+  - **Étapes** :  
+    1. Lancer le script : `ci/scripts/CheckLinks.py`.
+    2. Examiner la liste des liens marqués comme cassés.
+  - **Critères d’acceptation** :
+    - Aucun lien interne cassé.
+
+- CheckImages.py
+  - **Objectif** : Vérifier la taille et l'intégrité des images présentes dans /static.
+  - **Étapes** :
+    1. Lancer le script : `ci/scripts/CheckImages.py`.
+    2. Observer la sortie et les éventuels messages d'erreur.
+  - **Critères d’acceptation** :
+    - Le script s'exécute sans erreur.
+    - Les images hors limite sont listées ou aucune erreur si tout est OK.
+
+- CheckEmptyFiles.py
+  - **Objectif** : Vérifier la présence de pages vides dans le contenu.
+  - **Étapes** :
+    1. Lancer le script : `ci/scripts/CheckEmptyFiles.py`.
+    2. Examiner la liste des fichiers signalés comme vides.
+  - **Critères d’acceptation** :
+    - Le script signale correctement les fichiers vides ou indique qu'il n'y en a pas.
+
+- GenerateDocumentation.py
+  - **Objectif** : Générer la documentation des scripts et archetypes du projet.
+  - **Étapes** :
+    1. Lancer : `ci/scripts/GenerateDocumentation.py`.
+    2. Vérifier la création/mise à jour de `docs/scripts.md`.
+  - **Critères d’acceptation** :
+    - `docs/*.md` sont créés/écrasés sans erreur.
+    - La documentation contient les sections attendues (liste des scripts, descriptions).
+
+- CheckDates.py
+  - **Objectif** : Vérifier que les dates dans les contenus respectent le format attendu.
+  - **Étapes** :
+    1. Lancer : `ci/scripts/CheckDates.py`.
+    2. Vérifier la sortie listant les fichiers posant problème.
+  - **Critères d’acceptation** :
+    - Le script identifie correctement les dates mal formatées ou indique qu'il n'y en a pas.
+
+- CheckLinks.py
+  - **Objectif** : Vérifier l'accessibilité des liens internes et externes des fichiers Markdown.
+  - **Étapes** :
+    1. Lancer : `ci/scripts/CheckLinks.py`.
+    2. Examiner la liste des liens marqués comme cassés.
+  - **Critères d’acceptation** :
+    - Aucun lien interne cassé.
+    - Les domaines externes sont testés selon la configuration (FAST_CHECK).
+
+- BuildBackup.sh
+  - **Objectif** : Vérifier que le script de backup crée correctement une archive du projet.
+  - **Étapes** :
+    1. Lancer : `ci/scripts/BuildBackup.sh`.
+    2. Vérifier la création de l'archive de backup.
+  - **Critères d’acceptation** :
+    - L'archive est créée et contient les fichiers attendus.
+    - Le script se termine sans erreur.
 
 #### 3. Présence et affichage des ressources statiques
 
