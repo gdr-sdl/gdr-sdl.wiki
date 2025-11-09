@@ -93,7 +93,7 @@ Il est un complément aux cahiers de tests exploratoires et permet de vérifier 
 
 ---
 
-### 4. Exposition des points d’entrée `run()`
+### 4. Existence des méthodes d’entrée `run()`
 
 * **Objectif** : S’assurer que chaque module de script a une fonction `run()`.
 
