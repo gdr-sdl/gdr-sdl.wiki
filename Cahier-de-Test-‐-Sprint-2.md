@@ -120,7 +120,7 @@ Dans le contexte de la génération statique du site avec Hugo, les tests que no
   - **Objectif** : Générer la documentation des scripts et archetypes du projet.
   - **Étapes** :
     1. Lancer : `ci/scripts/GenerateDocumentation.py`.
-    2. Vérifier la création/mise à jour de `docs/scripts.md`.
+    2. Vérifier la création/mise à jour des documentations markdown dans `docs`.
   - **Critères d’acceptation** :
     - `docs/*.md` sont créés/écrasés sans erreur.
     - La documentation contient les sections attendues (liste des scripts, descriptions).
